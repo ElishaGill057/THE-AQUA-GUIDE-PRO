@@ -1,0 +1,62 @@
+/* ====================================
+   GLOBAL VARIABLES - SHARED BY ALL CARDS
+   ==================================== */
+
+:root {
+    /* Brand Colors */
+    --primary-blue: #00BCD4;
+    --deep-blue: #0097A7;
+    --light-blue: #B2EBF2;
+    --accent-blue: #00E5FF;
+    
+    /* Light Mode Colors (Default) */
+    --bg-primary: #FFFFFF;
+    --bg-secondary: #F8FDFF;
+    --text-primary: #1A3A47;
+    --text-secondary: #64748B;
+    --border-color: #E0F7FA;
+    
+    /* Effects */
+    --shadow: rgba(0, 188, 212, 0.1);
+    --shadow-hover: rgba(0, 188, 212, 0.2);
+    
+    /* Typography */
+    --font-body: 'Poppins', sans-serif;
+    --font-heading: 'Playfair Display', serif;
+    
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 3rem;
+    --spacing-xl: 4rem;
+    
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+    --radius-xl: 25px;
+    --radius-round: 50px;
+    
+    /* Transitions */
+    --transition-fast: 0.3s;
+    --transition-normal: 0.4s;
+    --transition-slow: 0.6s;
+}
+
+/* ====================================
+   DARK MODE
+   ==================================== */
+
+[data-theme="dark"] {
+    /* Dark Mode Colors */
+    --bg-primary: #1A1F2E;
+    --bg-secondary: #242936;
+    --text-primary: #FFFFFF;
+    --text-secondary: #B2C9D4;
+    --border-color: #2D3548;
+    
+    /* Adjusted Effects for Dark Mode */
+    --shadow: rgba(0, 0, 0, 0.3);
+    --shadow-hover: rgba(0, 188, 212, 0.3);
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - The Aqua Guide Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/admin-variables.css">
+    <link rel="stylesheet" href="../assets/css/admin-styles.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+            <div class="admin-logo">
+                <h2>⚙️ <span>Admin Panel</span></h2>
+            </div>
+            <ul class="admin-nav">
+                <li><a href="index.html" class="active">📊 <span>Dashboard</span></a></li>
+                <li><a href="website-control.html">🌐 <span>Website Control</span></a></li>
+                <li><a href="app-control.html">📱 <span>App Control</span></a></li>
+                <li><a href="users.html">👥 <span>Users</span></a></li>
+                <li><a href="shops.html">🏪 <span>Shops</span></a></li>
+                <li><a href="products.html">📦 <span>Products</span></a></li>
+                <li><a href="orders.html">🛒 <span>Orders</span></a></li>
+                <li><a href="content.html">📝 <span>Content</span></a></li>
+                <li><a href="analytics.html">📈 <span>Analytics</span></a></li>
+                <li><a href="settings.html">⚙️ <span>Settings</span></a></li>
+            </ul>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="admin-main">
+            <!-- Header -->
+            <div class="admin-header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p style="color: var(--admin-text-secondary); margin-top: 0.5rem;">Welcome back, Admin! Here's your overview.</p>
+                </div>
+                <div class="admin-actions">
+                    <button class="theme-toggle" id="themeToggle">🌙</button>
+                    <a href="../../../Website/pages/index.html" class="btn btn-primary">View Website</a>
+                </div>
+            </div>
+            
+            <!-- Stats Cards -->
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <div class="stat-icon blue">👥</div>
+                    <div class="stat-value">12,450</div>
+                    <div class="stat-label">Total Users</div>
+                    <div style="margin-top: 0.5rem; color: var(--admin-success); font-size: 0.875rem;">↑ 12% from last month</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon green">🏪</div>
+                    <div class="stat-value">385</div>
+                    <div class="stat-label">Active Shops</div>
+                    <div style="margin-top: 0.5rem; color: var(--admin-success); font-size: 0.875rem;">↑ 8% from last month</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon orange">📦</div>
+                    <div class="stat-value">5,240</div>
+                    <div class="stat-label">Products Listed</div>
+                    <div style="margin-top: 0.5rem; color: var(--admin-warning); font-size: 0.875rem;">↑ 15% from last month</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon purple">💰</div>
+                    <div class="stat-value">$45.2K</div>
+                    <div class="stat-label">Monthly Revenue</div>
+                    <div style="margin-top: 0.5rem; color: var(--admin-success); font-size: 0.875rem;">↑ 23% from last month</div>
+                </div>
+            </div>
+            
+            <!-- Platform Control -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+                <!-- Website Control -->
+                <div class="stat-card" style="cursor: pointer;" onclick="window.location.href='website-control.html'">
+                    <h3 style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                        🌐 Website Control
+                    </h3>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                        <div style="display: flex; justify-content: space-between; padding: 0.75rem; background: var(--admin-bg-secondary); border-radius: 8px;">
+                            <span>Status:</span>
+                            <span class="badge badge-success">Online</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 0.75rem; background: var(--admin-bg-secondary); border-radius: 8px;">
+                            <span>Pages:</span>
+                            <strong>18 Active</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 0.75rem; background: var(--admin-bg-secondary); border-radius: 8px;">
+                            <span>Daily Visitors:</span>
+                            <strong>8,542</strong>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Manage Website →</button>
+                </div>
+                
+                <!-- App Control -->
+                <div class="stat-card" style="cursor: pointer;" onclick="window.location.href='app-control.html'">
+                    <h3 style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                        📱 Mobile App Control
+                    </h3>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                        <div style="display: flex; justify-content: space-between; padding: 0.75rem; background: var(--admin-bg-secondary); border-radius: 8px;">
+                            <span>Status:</span>
+                            <span class="badge badge-warning">Development</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 0.75rem; background: var(--admin-bg-secondary); border-radius: 8px;">
+                            <span>Version:</span>
+                            <strong>v1.0.0 Beta</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; padding: 0.75rem; background: var(--admin-bg-secondary); border-radius: 8px;">
+                            <span>Test Users:</span>
+                            <strong>124</strong>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Manage App →</button>
+                </div>
+            </div>
+            
+            <!-- Recent Activity -->
+            <div class="admin-table-container">
+                <h3 style="margin-bottom: 1.5rem;">Recent Activity</h3>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Action</th>
+                            <th>User</th>
+                            <th>Platform</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>New shop registered</td>
+                            <td>AquaPro Store</td>
+                            <td>Website</td>
+                            <td>5 minutes ago</td>
+                            <td><span class="badge badge-success">Approved</span></td>
+                        </tr>
+                        <tr>
+                            <td>Product uploaded</td>
+                            <td>Green Aquatics</td>
+                            <td>Website</td>
+                            <td>12 minutes ago</td>
+                            <td><span class="badge badge-warning">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td>User registered</td>
+                            <td>john.doe@email.com</td>
+                            <td>Mobile App</td>
+                            <td>25 minutes ago</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                        </tr>
+                        <tr>
+                            <td>Order placed</td>
+                            <td>sarah.miller@email.com</td>
+                            <td>Website</td>
+                            <td>1 hour ago</td>
+                            <td><span class="badge badge-success">Completed</span></td>
+                        </tr>
+                        <tr>
+                            <td>Content reported</td>
+                            <td>Community Post #234</td>
+                            <td>Website</td>
+                            <td>2 hours ago</td>
+                            <td><span class="badge badge-danger">Review</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../assets/js/admin-theme.js"></script>
+</body>
+</html>

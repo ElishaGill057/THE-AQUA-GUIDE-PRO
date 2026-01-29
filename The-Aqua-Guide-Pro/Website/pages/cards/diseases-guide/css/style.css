@@ -1,0 +1,20 @@
+/* Diseases Guide - Specific Styles */
+
+
+.disease-card {
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.disease-card:hover {
+    box-shadow: 0 20px 60px var(--shadow-hover);
+}
+
+.disease-header {
+    background: linear-gradient(135deg, var(--primary-blue), var(--deep-blue));
+    color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+}
+        

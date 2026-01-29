@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fish Database - The Aqua Guide Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Global Styles -->
+    <link rel="stylesheet" href="../../../assets/css/variables.css">
+    <link rel="stylesheet" href="../../../assets/css/global.css">
+    <!-- Card Specific Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="../../index.html" class="logo">
+                <div class="logo-icon">📚</div>
+                <div>
+                    <div class="logo-text">The Aqua Guide Pro</div>
+                    <div class="tagline">Your Complete Aquarium Companion</div>
+                </div>
+            </a>
+            <div style="display: flex; gap: 1.5rem; align-items: center;">
+                <a href="../../index.html" class="btn btn-secondary">← Home</a>
+                <a href="#" class="btn btn-primary">Sign In</a>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Page Hero -->
+    <div class="page-hero">
+        <h1>📚 Fish Database</h1>
+        <p style="font-size: 1.1rem; color: var(--text-gray);">Complete information on 1000+ fish species</p>
+    </div>
+    
+    <!-- Main Content -->
+    <main>
+
+        <div class="container" style="padding: 3rem 2rem;">
+            <div style="margin-bottom: 3rem;">
+                <input type="text" placeholder="🔍 Search fish by name..." 
+                       style="width: 100%; padding: 1rem; border: 2px solid var(--border-light); border-radius: 50px; font-size: 1rem;">
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem;">
+                <div class="card">
+                    <div style="height: 200px; background: linear-gradient(135deg, var(--light-blue), var(--primary-blue)); border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 4rem; margin-bottom: 1rem;">🐠</div>
+                    <h3>Neon Tetra</h3>
+                    <p style="color: var(--text-gray);">Paracheirodon innesi</p>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                        <span style="background: #4CAF50; color: white; padding: 0.3rem 0.8rem; border-radius: 15px; font-size: 0.85rem;">Easy</span>
+                        <span style="background: var(--light-blue); padding: 0.3rem 0.8rem; border-radius: 15px; font-size: 0.85rem;">10 Gal</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div style="height: 200px; background: linear-gradient(135deg, #F093FB, #F5576C); border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 4rem; margin-bottom: 1rem;">🐟</div>
+                    <h3>Betta Fish</h3>
+                    <p style="color: var(--text-gray);">Betta splendens</p>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                        <span style="background: #4CAF50; color: white; padding: 0.3rem 0.8rem; border-radius: 15px; font-size: 0.85rem;">Easy</span>
+                        <span style="background: var(--light-blue); padding: 0.3rem 0.8rem; border-radius: 15px; font-size: 0.85rem;">5 Gal</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div style="height: 200px; background: linear-gradient(135deg, #4ECDC4, #44A08D); border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 4rem; margin-bottom: 1rem;">🐡</div>
+                    <h3>Discus</h3>
+                    <p style="color: var(--text-gray);">Symphysodon spp.</p>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                        <span style="background: #FF9800; color: white; padding: 0.3rem 0.8rem; border-radius: 15px; font-size: 0.85rem;">Expert</span>
+                        <span style="background: var(--light-blue); padding: 0.3rem 0.8rem; border-radius: 15px; font-size: 0.85rem;">55 Gal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>The Aqua Guide Pro</h3>
+                <p>Your Complete Aquarium Companion</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="../../index.html">Home</a></li>
+                    <li><a href="../fish-database/index.html">Fish Database</a></li>
+                    <li><a href="../marketplace/index.html">Marketplace</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Aqua Guide Pro. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Card Specific JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

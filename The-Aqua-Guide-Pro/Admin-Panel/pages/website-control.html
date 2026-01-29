@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Control - Admin Panel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/admin-variables.css">
+    <link rel="stylesheet" href="../assets/css/admin-styles.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="admin-sidebar">
+            <div class="admin-logo">
+                <h2>⚙️ <span>Admin Panel</span></h2>
+            </div>
+            <ul class="admin-nav">
+                <li><a href="index.html">📊 <span>Dashboard</span></a></li>
+                <li><a href="website-control.html" class="active">🌐 <span>Website Control</span></a></li>
+                <li><a href="app-control.html">📱 <span>App Control</span></a></li>
+                <li><a href="users.html">👥 <span>Users</span></a></li>
+                <li><a href="shops.html">🏪 <span>Shops</span></a></li>
+                <li><a href="products.html">📦 <span>Products</span></a></li>
+                <li><a href="orders.html">🛒 <span>Orders</span></a></li>
+                <li><a href="content.html">📝 <span>Content</span></a></li>
+                <li><a href="analytics.html">📈 <span>Analytics</span></a></li>
+                <li><a href="settings.html">⚙️ <span>Settings</span></a></li>
+            </ul>
+        </aside>
+        
+        <main class="admin-main">
+            <div class="admin-header">
+                <div>
+                    <h1>🌐 Website Control</h1>
+                    <p style="color: var(--admin-text-secondary); margin-top: 0.5rem;">Manage all website pages and features</p>
+                </div>
+                <div class="admin-actions">
+                    <button class="theme-toggle" id="themeToggle">🌙</button>
+                    <a href="../../../Website/pages/index.html" target="_blank" class="btn btn-primary">View Live Site</a>
+                </div>
+            </div>
+            
+            <!-- Website Stats -->
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <div class="stat-icon blue">📄</div>
+                    <div class="stat-value">18</div>
+                    <div class="stat-label">Active Pages</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green">✅</div>
+                    <div class="stat-value">Online</div>
+                    <div class="stat-label">Website Status</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange">👁️</div>
+                    <div class="stat-value">8,542</div>
+                    <div class="stat-label">Daily Visitors</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple">⚡</div>
+                    <div class="stat-value">1.2s</div>
+                    <div class="stat-label">Avg Load Time</div>
+                </div>
+            </div>
+            
+            <!-- Pages Management -->
+            <div class="admin-table-container">
+                <h3 style="margin-bottom: 1.5rem;">All Website Pages</h3>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Page</th>
+                            <th>Status</th>
+                            <th>Views (Today)</th>
+                            <th>Last Updated</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>📚 Fish Database</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                            <td>1,234</td>
+                            <td>2 hours ago</td>
+                            <td>
+                                <button class="btn btn-sm btn-primary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Disable</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>🩺 Diseases Guide</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                            <td>892</td>
+                            <td>5 hours ago</td>
+                            <td>
+                                <button class="btn btn-sm btn-primary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Disable</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>🛒 Marketplace</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                            <td>2,156</td>
+                            <td>1 hour ago</td>
+                            <td>
+                                <button class="btn btn-sm btn-primary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Disable</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>👥 Community Forum</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                            <td>1,567</td>
+                            <td>3 hours ago</td>
+                            <td>
+                                <button class="btn btn-sm btn-primary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Disable</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>🧮 Aquarium Calculator</td>
+                            <td><span class="badge badge-success">Active</span></td>
+                            <td>743</td>
+                            <td>Yesterday</td>
+                            <td>
+                                <button class="btn btn-sm btn-primary">Edit</button>
+                                <button class="btn btn-sm btn-danger">Disable</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Quick Actions -->
+            <div style="margin-top: 2rem;">
+                <h3 style="margin-bottom: 1rem;">Quick Actions</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                    <button class="btn btn-primary">+ Add New Page</button>
+                    <button class="btn btn-success">Publish Changes</button>
+                    <button class="btn btn-danger">Take Offline</button>
+                    <button class="btn btn-primary">View Analytics</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../assets/js/admin-theme.js"></script>
+</body>
+</html>

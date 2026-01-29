@@ -1,0 +1,32 @@
+/* Fish Database - Specific Styles */
+
+
+.fish-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.fish-card {
+    transition: transform 0.3s;
+}
+
+.fish-card:hover {
+    transform: scale(1.05);
+}
+
+.difficulty-easy {
+    background: #4CAF50;
+    color: white;
+}
+
+.difficulty-medium {
+    background: #FF9800;
+    color: white;
+}
+
+.difficulty-expert {
+    background: #F44336;
+    color: white;
+}
+        

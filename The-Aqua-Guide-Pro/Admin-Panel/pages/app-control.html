@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Control - Admin Panel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/admin-variables.css">
+    <link rel="stylesheet" href="../assets/css/admin-styles.css">
+</head>
+<body>
+    <div class="admin-container">
+        <aside class="admin-sidebar">
+            <div class="admin-logo">
+                <h2>⚙️ <span>Admin Panel</span></h2>
+            </div>
+            <ul class="admin-nav">
+                <li><a href="index.html">📊 <span>Dashboard</span></a></li>
+                <li><a href="website-control.html">🌐 <span>Website Control</span></a></li>
+                <li><a href="app-control.html" class="active">📱 <span>App Control</span></a></li>
+                <li><a href="users.html">👥 <span>Users</span></a></li>
+                <li><a href="shops.html">🏪 <span>Shops</span></a></li>
+                <li><a href="products.html">📦 <span>Products</span></a></li>
+                <li><a href="orders.html">🛒 <span>Orders</span></a></li>
+                <li><a href="content.html">📝 <span>Content</span></a></li>
+                <li><a href="analytics.html">📈 <span>Analytics</span></a></li>
+                <li><a href="settings.html">⚙️ <span>Settings</span></a></li>
+            </ul>
+        </aside>
+        
+        <main class="admin-main">
+            <div class="admin-header">
+                <div>
+                    <h1>📱 Mobile App Control</h1>
+                    <p style="color: var(--admin-text-secondary); margin-top: 0.5rem;">Manage iOS and Android applications</p>
+                </div>
+                <div class="admin-actions">
+                    <button class="theme-toggle" id="themeToggle">🌙</button>
+                </div>
+            </div>
+            
+            <!-- App Stats -->
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <div class="stat-icon blue">📱</div>
+                    <div class="stat-value">v1.0.0</div>
+                    <div class="stat-label">Current Version</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange">👥</div>
+                    <div class="stat-value">124</div>
+                    <div class="stat-label">Beta Testers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green">✅</div>
+                    <div class="stat-value">85%</div>
+                    <div class="stat-label">Build Success</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon purple">⭐</div>
+                    <div class="stat-value">4.8</div>
+                    <div class="stat-label">Beta Rating</div>
+                </div>
+            </div>
+            
+            <!-- Platform Status -->
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+                <!-- iOS -->
+                <div class="stat-card">
+                    <h3 style="margin-bottom: 1rem;">🍎 iOS App</h3>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Status:</span>
+                            <span class="badge badge-warning">Development</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Version:</span>
+                            <strong>v1.0.0 Beta</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Build:</span>
+                            <strong>#234</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Testers:</span>
+                            <strong>67 Active</strong>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Manage iOS</button>
+                </div>
+                
+                <!-- Android -->
+                <div class="stat-card">
+                    <h3 style="margin-bottom: 1rem;">🤖 Android App</h3>
+                    <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Status:</span>
+                            <span class="badge badge-warning">Development</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Version:</span>
+                            <strong>v1.0.0 Beta</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Build:</span>
+                            <strong>#241</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between;">
+                            <span>Testers:</span>
+                            <strong>57 Active</strong>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Manage Android</button>
+                </div>
+            </div>
+            
+            <!-- Features Management -->
+            <div class="admin-table-container">
+                <h3 style="margin-bottom: 1.5rem;">App Features</h3>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>iOS Status</th>
+                            <th>Android Status</th>
+                            <th>Priority</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>📚 Fish Database</td>
+                            <td><span class="badge badge-success">Ready</span></td>
+                            <td><span class="badge badge-success">Ready</span></td>
+                            <td>High</td>
+                            <td><button class="btn btn-sm btn-primary">Configure</button></td>
+                        </tr>
+                        <tr>
+                            <td>🛒 Marketplace</td>
+                            <td><span class="badge badge-warning">Testing</span></td>
+                            <td><span class="badge badge-success">Ready</span></td>
+                            <td>High</td>
+                            <td><button class="btn btn-sm btn-primary">Configure</button></td>
+                        </tr>
+                        <tr>
+                            <td>👥 Community</td>
+                            <td><span class="badge badge-warning">Testing</span></td>
+                            <td><span class="badge badge-warning">Testing</span></td>
+                            <td>Medium</td>
+                            <td><button class="btn btn-sm btn-primary">Configure</button></td>
+                        </tr>
+                        <tr>
+                            <td>🔔 Push Notifications</td>
+                            <td><span class="badge badge-success">Ready</span></td>
+                            <td><span class="badge badge-success">Ready</span></td>
+                            <td>High</td>
+                            <td><button class="btn btn-sm btn-primary">Configure</button></td>
+                        </tr>
+                        <tr>
+                            <td>📸 Image Upload</td>
+                            <td><span class="badge badge-danger">Issues</span></td>
+                            <td><span class="badge badge-warning">Testing</span></td>
+                            <td>Medium</td>
+                            <td><button class="btn btn-sm btn-primary">Configure</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Quick Actions -->
+            <div style="margin-top: 2rem;">
+                <h3 style="margin-bottom: 1rem;">Quick Actions</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                    <button class="btn btn-primary">Build New Version</button>
+                    <button class="btn btn-success">Push Update</button>
+                    <button class="btn btn-danger">Rollback Version</button>
+                    <button class="btn btn-primary">View Crash Logs</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../assets/js/admin-theme.js"></script>
+</body>
+</html>

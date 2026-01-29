@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Aqua Guide Pro - Your Complete Aquarium Companion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/variables.css">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <style>
+        .hero {
+            background: linear-gradient(135deg, var(--light-blue) 0%, var(--white) 100%);
+            padding: 6rem 3rem;
+            text-align: center;
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
+            color: var(--white);
+            padding: 0.6rem 1.5rem;
+            border-radius: var(--radius-round);
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+        
+        .hero h1 {
+            font-family: var(--font-heading);
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+        }
+        
+        .hero h1 span {
+            color: var(--primary-blue);
+        }
+        
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            padding: 6rem 3rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .feature-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            box-shadow: 0 10px 40px var(--shadow);
+            transition: all var(--transition-normal);
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-blue), var(--accent-blue));
+            transform: scaleX(0);
+            transition: transform var(--transition-normal);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px var(--shadow-hover);
+        }
+        
+        .feature-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--light-blue), var(--primary-blue));
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            transition: transform var(--transition-normal);
+        }
+        
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+        
+        .feature-card h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        
+        .feature-card p {
+            color: var(--text-gray);
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+        
+        .card-arrow {
+            color: var(--primary-blue);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .card-arrow::after {
+            content: '→';
+            transition: transform var(--transition-fast);
+        }
+        
+        .feature-card:hover .card-arrow::after {
+            transform: translateX(5px);
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero-stats { flex-direction: column; gap: 1.5rem; }
+            .features-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">🐠</div>
+                <div>
+                    <div class="logo-text">The Aqua Guide Pro</div>
+                    <div class="tagline">Your Complete Aquarium Companion</div>
+                </div>
+            </a>
+            <div style="display: flex; gap: 1.5rem; align-items: center;">
+                <a href="#" class="btn btn-secondary">Sign In</a>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <div class="hero-badge">🐠 Your Complete Aquarium Companion</div>
+        <h1>Welcome to <span>The Aqua Guide Pro</span></h1>
+        <p style="font-size: 1.2rem; color: var(--text-gray); max-width: 800px; margin: 0 auto 2rem;">
+            Everything you need for successful fishkeeping - from beginner guides to expert tools, marketplace, and community.
+        </p>
+        <div class="hero-stats">
+            <div><div class="stat-number">1000+</div><div class="stat-label" style="color: var(--text-gray);">Fish Species</div></div>
+            <div><div class="stat-number">18</div><div class="stat-label" style="color: var(--text-gray);">Features</div></div>
+            <div><div class="stat-number">Global</div><div class="stat-label" style="color: var(--text-gray);">Community</div></div>
+        </div>
+    </section>
+    
+    <div class="features-grid">
+        <a href="cards/fish-database/index.html" class="feature-card">
+            <div class="feature-icon">📚</div>
+            <h3>Fish Database</h3>
+            <p>Complete information on 1000+ fish species with care guides and compatibility charts.</p>
+            <span class="card-arrow">Explore Database</span>
+        </a>
+        
+        <a href="cards/diseases-guide/index.html" class="feature-card">
+            <div class="feature-icon">🩺</div>
+            <h3>Diseases Guide</h3>
+            <p>Identify, treat, and prevent common fish diseases with expert guidance.</p>
+            <span class="card-arrow">View Diseases</span>
+        </a>
+        
+        <a href="cards/fish-identification/index.html" class="feature-card">
+            <div class="feature-icon">🔍</div>
+            <h3>AI Fish Identification</h3>
+            <p>Upload a photo and let AI identify the species instantly.</p>
+            <span class="card-arrow">Try Identifier</span>
+        </a>
+        
+        <a href="cards/behavior-guide/index.html" class="feature-card">
+            <div class="feature-icon">👁️</div>
+            <h3>Fish Behavior Guide</h3>
+            <p>Learn to read fish behavior, mood indicators, and breeding signs.</p>
+            <span class="card-arrow">Learn Behavior</span>
+        </a>
+        
+        <a href="cards/aquarium-calculator/index.html" class="feature-card">
+            <div class="feature-icon">🧮</div>
+            <h3>Aquarium Calculator</h3>
+            <p>Calculate perfect tank size based on your fish selection.</p>
+            <span class="card-arrow">Calculate Size</span>
+        </a>
+        
+        <a href="cards/compatibility-checker/index.html" class="feature-card">
+            <div class="feature-icon">✅</div>
+            <h3>Compatibility Checker</h3>
+            <p>Check if your selected fish can live together peacefully.</p>
+            <span class="card-arrow">Check Compatibility</span>
+        </a>
+        
+        <a href="cards/water-parameters/index.html" class="feature-card">
+            <div class="feature-icon">💧</div>
+            <h3>Water Parameters</h3>
+            <p>Monitor and track all water quality parameters with reminders.</p>
+            <span class="card-arrow">Track Parameters</span>
+        </a>
+        
+        <a href="cards/maintenance-planner/index.html" class="feature-card">
+            <div class="feature-icon">📅</div>
+            <h3>Maintenance Planner</h3>
+            <p>Never miss water changes with automated maintenance reminders.</p>
+            <span class="card-arrow">Plan Maintenance</span>
+        </a>
+        
+        <a href="cards/my-aquarium/index.html" class="feature-card">
+            <div class="feature-icon">🐠</div>
+            <h3>My Aquarium</h3>
+            <p>Track your tanks, fish inventory, and feeding schedules.</p>
+            <span class="card-arrow">Track My Tank</span>
+        </a>
+        
+        <a href="cards/feeding-guide/index.html" class="feature-card">
+            <div class="feature-icon">🍽️</div>
+            <h3>Feeding Guide</h3>
+            <p>Species-specific diets, schedules, and homemade recipes.</p>
+            <span class="card-arrow">Learn Feeding</span>
+        </a>
+        
+        <a href="cards/breeding-guide/index.html" class="feature-card">
+            <div class="feature-icon">🥚</div>
+            <h3>Breeding Guide</h3>
+            <p>Step-by-step breeding techniques for popular species.</p>
+            <span class="card-arrow">Start Breeding</span>
+        </a>
+        
+        <a href="cards/aquascaping/index.html" class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3>Aquascaping Ideas</h3>
+            <p>Browse stunning tank designs and get inspiration.</p>
+            <span class="card-arrow">Get Inspired</span>
+        </a>
+        
+        <a href="cards/marketplace/index.html" class="feature-card">
+            <div class="feature-icon">🛒</div>
+            <h3>Marketplace</h3>
+            <p>Buy fish, plants, and equipment from verified shops.</p>
+            <span class="card-arrow">Browse Store</span>
+        </a>
+        
+        <a href="cards/shop-registration/index.html" class="feature-card">
+            <div class="feature-icon">🏪</div>
+            <h3>Shop Registration</h3>
+            <p>Register your shop and manage inventory globally.</p>
+            <span class="card-arrow">Register Shop</span>
+        </a>
+        
+        <a href="cards/community/index.html" class="feature-card">
+            <div class="feature-icon">👥</div>
+            <h3>Community Forum</h3>
+            <p>Connect with aquarists and get expert advice worldwide.</p>
+            <span class="card-arrow">Join Community</span>
+        </a>
+        
+        <a href="cards/events/index.html" class="feature-card">
+            <div class="feature-icon">🏆</div>
+            <h3>Events & Contests</h3>
+            <p>Join global contests and showcase your tanks.</p>
+            <span class="card-arrow">View Events</span>
+        </a>
+        
+        <a href="cards/expert-consultation/index.html" class="feature-card">
+            <div class="feature-icon">🎓</div>
+            <h3>Expert Consultation</h3>
+            <p>Book consultations with professional aquarists.</p>
+            <span class="card-arrow">Book Session</span>
+        </a>
+        
+        <a href="cards/admin-panel/index.html" class="feature-card">
+            <div class="feature-icon">⚙️</div>
+            <h3>Admin Panel</h3>
+            <p>Complete platform management for administrators.</p>
+            <span class="card-arrow">Admin Access</span>
+        </a>
+    </div>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>The Aqua Guide Pro</h3>
+                <p>Your Complete Aquarium Companion - Making fishkeeping accessible to everyone, everywhere.</p>
+                <p style="margin-top: 1rem; font-weight: 600; color: var(--primary-blue);">🌐 theaquaguidepro.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="cards/fish-database/index.html">Fish Database</a></li>
+                    <li><a href="cards/marketplace/index.html">Marketplace</a></li>
+                    <li><a href="cards/community/index.html">Community</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 The Aqua Guide Pro. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Theme Toggle Script -->
+    <script src="../assets/js/theme-toggle.js"></script>
+</body>
+</html>

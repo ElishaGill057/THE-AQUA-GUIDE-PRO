@@ -1,0 +1,42 @@
+/* ====================================
+   ADMIN PANEL - VARIABLES
+   ==================================== */
+
+:root {
+    /* Admin Brand Colors */
+    --admin-primary: #6366F1;
+    --admin-secondary: #8B5CF6;
+    --admin-success: #10B981;
+    --admin-warning: #F59E0B;
+    --admin-danger: #EF4444;
+    --admin-info: #06B6D4;
+    
+    /* Light Mode (Default) */
+    --admin-bg-primary: #FFFFFF;
+    --admin-bg-secondary: #F9FAFB;
+    --admin-bg-sidebar: #1F2937;
+    --admin-text-primary: #111827;
+    --admin-text-secondary: #6B7280;
+    --admin-border: #E5E7EB;
+    
+    /* Sidebar Colors */
+    --sidebar-bg: #1F2937;
+    --sidebar-text: #D1D5DB;
+    --sidebar-hover: #374151;
+    --sidebar-active: #6366F1;
+}
+
+/* Dark Mode */
+[data-theme="dark"] {
+    --admin-bg-primary: #111827;
+    --admin-bg-secondary: #1F2937;
+    --admin-bg-sidebar: #0F172A;
+    --admin-text-primary: #F9FAFB;
+    --admin-text-secondary: #9CA3AF;
+    --admin-border: #374151;
+    
+    --sidebar-bg: #0F172A;
+    --sidebar-text: #D1D5DB;
+    --sidebar-hover: #1E293B;
+    --sidebar-active: #6366F1;
+}
